@@ -1,6 +1,6 @@
 <h1>Modelo de Domínio</h1>
 <h3> Introdução </h3>
- Esse documento tem por objetivo apresentar o modelo de domínio. A finalidade desse modelo é apresentar os produtos e eventos importantes para o domínio do negócio, detalhar uma entidade de negócio e comparar formalmente os resultados da modelagem de objeto com a visão dos envolvidos. [1]
+ Esse documento tem por objetivo apresentar o modelo de domínio. A finalidade desse modelo é apresentar os produtos e eventos importantes para o domínio do negócio, detalhar uma entidade de negócio e comparar formalmente os resultados da modelagem de objeto com a visão dos envolvidos.
 
 <h3> Unidades organizacionais</h3> 
 Nessa seção, os domínios serão apresentados.
