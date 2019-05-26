@@ -1,12 +1,106 @@
-Caso de Uso | E5 - Buscar Professor
---------- | ------
-Descrição   | Pesquisa por professores cadastrados no sistema
-Ator(es)    | Primário: Secretário
-Prioridade    | Alta
-Risco  | Baixo
-Pre-condições / Suposições    | 1. Já existem professores cadastrados no sistema;<br>2. O secretário já sabe qual professor vai buscar e algumas dados sobre ele;<br>3. O secretário está com o sistema iniciado na tela principal.
-Trigger    | O Secretário necessecita dos dados de um professor; Atualização de professor
-Fluxo de Eventos    | 1. O Secretário seleciona a opção “Pesquisar Professor” no sistema;<br>2. O Sistema exibe a tela de busca de professores;<br>3. O Secretário fornece ao sistema os dados que ele já sabe sobre o professor;<br>4. O Secretário seleciona a opção “Buscar”;<br>5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis professores que o Secretário estava procurando.
-Fluxo Alternativo  | 4.a O Sistema não encontrou nenhum Professor com os dados informados<br> 4.a.1 O Sistema informa que nenhum professor foi encontrado com os dados fornecidos;<br> 4.a.2 Retorna para o passo 2.
-Pós-condições    |  
-Requisitos não- funcionais relacionados     | E1-1. Performance
+
+# Tabela de Cenários
+<table>
+<tr>
+<th>Número </th>
+<th>Cenário</th>
+</tr>
+<tr>
+<td>01</td>
+<td>FP</td>
+</tr>
+<tr>
+<td>02</td>
+<td>FP+FA01+FP</td>
+</tr>
+</table>
+
+## Tabela de decisão
+<table>
+<tr>
+<th></th>
+<th></th>
+<th>01</th>
+<th>02</th>
+</tr>
+<tr>
+<td>Decisão</td>
+<td>Fornecer dados ao sistema sobre o aluno?<br>
+Encontrar aluno?</td>
+<td> Sim <br> Sim</td>
+<td> Sim <br> Não</td>
+</tr>
+<tr>
+<td>Ação</td>
+<td>Sistema retorna lista de aluno?<br>
+Sistema informa que nenhum aluno foi encontrado?</td>
+<td> Sim <br> - </td>
+<td> Não <br> Sim </td>
+</tr><tr>
+</table>
+
+# Especificação
+## TC01
+### Ambiente
+* Professor já estar cadastrado
+* Nome do aluno ser "Joao"
+### Procedimento
+* Seleciona a opção "Pesquisar Professor"
+* Fornece dados do professor
+* Insere informação
+* Seleciona a opção "Buscar"
+### Valores
+<table>
+<tr>
+<th></th>
+<th>Nome</th>
+<th>CBJ</th>
+</tr>
+<tr>
+<td>TC01</td>
+<td>Joao</td>
+<td>310</td>
+</table>
+
+### Resultados
+<table>
+<tr>
+<th></th>
+<th>Ação do sistema</th>
+</tr>
+<tr>
+<td>TC01</td>
+<td>Retorna professores</td>
+</tr>
+</table>
+
+## TC02
+### Ambiente
+* Professor já estar cadastrado
+* Nome do aluno ser "Paulera"
+### Procedimento
+* Preenche campo de busca
+### Valores
+<table>
+<tr>
+<th></th>
+<th>Nome</th>
+<th>CBJ</th>
+</tr>
+<tr>
+<td>TC01</td>
+<td>Paulera</td>
+<td>300</td>
+</table>
+
+### Resultados
+<table>
+<tr>
+<th></th>
+<th>Ação do sistema</th>
+</tr>
+<tr>
+<td>TC01</td>
+<td>Nenhum professor encontrado de acordo com os dados</td>
+</tr>
+</table>
