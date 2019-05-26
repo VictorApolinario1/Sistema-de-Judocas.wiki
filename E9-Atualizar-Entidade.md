@@ -1,12 +1,197 @@
-Caso de Uso | E9 - Atualizar Entidade
---------- | ------
-Descrição   | Atualiza os dados de uma Entidade previamente cadastrada no sistema.
-Ator(es)    | Primário: Secretário
-Prioridade    | Alta
-Risco  | Baixo
-Pre-condições / Suposições    | 1. O Secretário está com o sistema iniciado na tela principal.
-Trigger    | Mudanças nos dados da Entidade são notificados ao Secretário.
-Fluxo de Eventos  | 1. O Secretário seleciona a opção “Atualizar Entidade” no sistema; <br> 2. O Sistema exibe a tela de atualização de entidades; <br>3.	O Secretário fornece ao sistema o número de registro da Entidade a ser atualizada; <br>4. O Sistema exibe os dados da Entidade a ser atualizada <br>5. O Secretário fornece os novos dados da Entidade; <br> 6. O Secretário seleciona a opção “Atualizar Dados”; <br>7. O Sistema confirma a atualização dos dados da Entidade.
-Fluxo Alternativo | 3.a. O Secretário não sabe o número de registro da Entidade <br>O Secretário seleciona a opção “Procurar Entidade”<br>O Sistema mostra a tela de busca de entidades;<br>O Secretário fornece ao sistema os dados que ele já sabe sobre a entidade;<br>O Secretário seleciona a opção “Buscar”; <br>De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis entidades que o Secretário estava procurando; <br>O Secretário seleciona a Entidade que está procurando. 6.a Dados inválidos foram fornecidos<br>6.a.1	O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrijidos; <br>6.a.2	Retorna para o passo 3. <br>6.b	Dados obrigatórios não foram fornecidos<br>6.b.1	O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos; <br>6.b.2	Retorna para o passo 3. <br>
-Pós-condições    | 
-Requisitos não- funcionais relacionados     | E1-1. Usabilidade <br>E1-2. Integridade de Dados
+# Tabela de Cenários
+<table>
+<tr>
+<th>Número </th>
+<th>Cenário</th>
+</tr>
+<tr>
+<td>01</td>
+<td>FP</td>
+</tr>
+<tr>
+<td>02</td>
+<td>FP+FA01+FP</td>
+</tr><tr>
+<td>03</td>
+<td>FP+FA02+FP</td>
+</tr><tr>
+<td>04</td>
+<td>FP+FA03+FP</td>
+</tr>
+</table>
+
+## Tabela de decisão
+<table>
+<tr>
+<th></th>
+<th></th>
+<th>01</th>
+<th>02</th>
+<th>03</th>
+<th>04</th>
+</tr>
+<tr>
+<td>Decisão</td>
+<td>Secretário sabe o número de registro de Entidade?<br>
+Dados inválidos foram fornecidos?<br>
+Dados obrigatórios foram todos fornecidos?</td>
+<td> Sim <br> - <br> - </td>
+<td> Não <br> - <br> - </td>
+<td> Sim <br> Sim <br> - </td>
+<td> Sim <br> Não <br> Sim </td>
+</tr>
+<tr>
+<td>Ação</td>
+<td>Seleciona opção buscar?<br>
+Corrige dados?<br>
+Fornece mais dados?</td>
+<td> Não <br> - <br> - </td>
+<td> Sim <br> - <br> - </td>
+<td> Não <br> Sim <br> - </td>
+<td> Não <br> Não <br> Sim </td>
+</tr><tr>
+</table>
+
+# Especificação
+## TC01
+### Ambiente
+* Entidade já estar cadastrado
+* Nome do Entidade ser "Fatec" e o número de registro ser "123", CPF 532.876.567-86, email ser juvenaspigas@gmail.com, data-nascimento 08/05/99, RG 64.671.254-2, orgão SSP, telefone 1 ser 2342-5678
+### Procedimento
+* Selecionar opção "atualizar Entidade"
+* Fornecer número CBJ do Entidade
+* Fornecer novos dados
+* Selecionar a opção "atualizar dados"
+
+### Valores
+<table>
+<tr>
+<th></th>
+<th>Nome</th>
+<th>Endereco</th>
+<th>Tel</th>
+<th>Bairro</th>
+<th>Numero</th>
+</tr>
+<tr>
+<td>TC01</td>
+<td>Fatec</td>
+<td>rua ipiranga</td>
+<td>44477383</td>
+<td>Ipiranga</td>
+<td>139</td>
+</tr>
+</table>
+
+### Resultados
+<table>
+<tr>
+<th></th>
+<th>Nome do Entidade</th>
+<th>Mensagem do sistema</th>
+</tr>
+<tr>
+<td>TC01</td>
+<td>Fatec</td>
+<td>Confirma atualização de dados</td>
+</tr>
+</table>
+
+## TC02
+### Ambiente
+* Entidade já estar cadastrado
+* Nome do Entidade ser "Mackenzie" e o número de registro ser "123"
+* O secretário não sabe o número de registro do Entidade
+### Procedimento
+* Selecionar opção "procurar Entidade"
+* Fornece dados
+* Seleciona "buscar"
+* Seleciona Entidade buscado
+
+### Valores
+<table>
+<th>Nome</th>
+<th>Endereco</th>
+<th>Tel</th>
+<th>Bairro</th>
+<th>Numero</th>
+</tr>
+<tr>
+<td>TC01</td>
+<td>Mackenzie</td>
+<td>rua Maria Antonia</td>
+<td>44477383</td>
+<td>Higienopolis</td>
+<td>227</td>
+</tr>
+</table>
+
+### Resultados
+<table>
+<tr>
+<th></th>
+<th>Ação do sistema</th>
+</tr>
+<tr>
+<td>TC01</td>
+<td>Retorna a lista de possíveis Entidades</td>
+</tr>
+</table>
+
+## TC03
+### Ambiente
+* Entidade já estar cadastrado
+* Número de registro do Entidade ser 1243
+### Procedimento
+* Selecionar opção "atualizar Entidade"
+* Fornece número de registro de Entidade
+* Fornece novos dados do Entidade
+* Seleciona a opção "atualizar dados"
+* Fornece número de registro do Entidade
+* Fornece novos dados corrigidos do Entidade
+* Seleciona a opção "atualizar dados"
+
+### Valores
+<table>
+<tr>
+<th></th>
+<th>Nome</th>
+<th>CBJ</th>
+<th>CBJ digitado</th>
+<th>Nome novo</th>
+</tr>
+<tr>
+<td>TC01</td>
+<td>Mackenzie</td>
+<td>123</td>
+<td></td>
+<td>Harward</td></tr>
+<tr>
+<td>TC02</td>
+<td>Mackenzie</td>
+<td>123</td>
+<td></td>
+<td>Harward</td></tr>
+</tr>
+</table>
+
+### Resultados
+<table>
+<tr>
+<th></th>
+<th>Nome do Entidade</th>
+<th>Mensagem do sistema</th>
+</tr>
+<tr>
+<td>TC01</td>
+<td>Harward</td>
+<td>Confirma atualização dos dados</td>
+</tr>
+<tr>
+</tr>
+<tr>
+<td>TC02</td>
+<td>Harward</td>
+<td>Informa que dados inválidos foram fornecidos</td>
+</tr>
+</table>
