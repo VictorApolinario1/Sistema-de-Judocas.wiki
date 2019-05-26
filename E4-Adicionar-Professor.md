@@ -38,7 +38,7 @@ Dados obrigatórios foram todos fornecidos?</td>
 <td> Sim <br> - <br> - </td>
 <td> Não <br> - <br> - </td>
 <td> Sim <br> Sim <br> - </td>
-<td> Sim <br> Não <br> Sim </td>
+<td> Sim <br> Sim <br> Sim </td>
 </tr>
 <tr>
 <td>Ação</td>
