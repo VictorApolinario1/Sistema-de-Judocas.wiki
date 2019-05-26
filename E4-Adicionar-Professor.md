@@ -166,7 +166,7 @@ Fornece mais dados?</td>
 <td>Marcos</td>
 <td>123</td>
 <td></td>
-<td>Marcuide</td></tr>
+<td>Marcos</td></tr>
 <tr>
 
 </table>
@@ -180,7 +180,7 @@ Fornece mais dados?</td>
 </tr>
 <tr>
 <td>TC01</td>
-<td>Marcuide</td>
+<td>Marcos</td>
 <td>Dados invalidos fornecidos</td>
 </tr>
 <tr>
@@ -220,13 +220,7 @@ Fornece mais dados?</td>
 <td>123</td>
 <td></td>
 <td>Marcuide</td></tr>
-<tr>
-<td>TC02</td>
-<td>Morcas</td>
-<td>123</td>
-<td></td>
-<td>Marcuide</td></tr>
-</tr>
+
 </table>
 
 ### Resultados
