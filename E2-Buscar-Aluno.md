@@ -1,12 +1,110 @@
-Caso de Uso | E2 - Buscar Aluno
---------- | ------
-Descrição   | Pesquisa por alunos cadastrados no sistema
-Ator(es)    | Primário: Secretário
-Prioridade    | Alta
-Risco  | Baixo
-Pre-condições / Suposições    | 1.	Já existem alunos cadastrados no sistema;<br>2.	O secretário já sabe qual aluno vai buscar e algumas dados sobre ele;<br>3. O secretário está com o sistema iniciado na tela principal.
-Trigger    | O Secretário necessecita dos dados de um aluno; Atualização de aluno;
-Fluxo de Eventos    | 1. O Secretário seleciona a opção “Pesquisar Aluno” no sistema; <br> 2. O Sistema exibe a tela de busca de alunos;<br>3.	O Secretário fornece ao sistema os dados que ele já sabe sobre o aluno;<br>4.	O Secretário seleciona a opção “Buscar”;<br>5.	De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis alunos que o Secretário estava procurando.<br>
-Fluxo Alternativo  | 4.a	O Sistema não encontrou nenhum Aluno com os dados informados<br>4.a.1	O Sistema informa que nenhum aluno foi encontrado com os dados fornecidos;<br>4.a.2	Retorna para o passo 2.
-Pós-condições    | 
-Requisitos não- funcionais relacionados     | E1-1. Performance
+![](https://github.com/VictorApolinario1/Sistema-de-Judocas/blob/master/documentos/IMGs/E2.jpeg)
+
+# Tabela de Cenários
+<table>
+<tr>
+<th>Número</th>
+<th>Cenário</th>
+</tr>
+<tr>
+<td>01</td>
+<td>FP</td>
+</tr>
+<tr>
+<td>02</td>
+<td>FP+FA01+FP</td>
+</tr><tr>
+<td>03</td>
+<td>FP+FA02+FP</td>
+</tr>
+</table>
+
+## Tabela de decisão
+<table>
+<tr>
+<th></th>
+<th></th>
+<th>01</th>
+<th>02</th>
+</tr>
+<tr>
+<td>Decisão</td>
+<td>Fornecer dados ao sistema sobre o aluno?<br>
+Encontrar aluno?</td>
+<td> Sim <br> Sim</td>
+<td> Sim <br> Não</td>
+</tr>
+<tr>
+<td>Ação</td>
+<td>Sistema retorna lista de aluno?<br>
+Sistema informa que nenhum aluno foi encontrado?</td>
+<td> Sim <br> - </td>
+<td> Não <br> Sim </td>
+</tr><tr>
+</table>
+
+# Especificação
+## TC01
+### Ambiente
+* Aluno já estar cadastrado
+* Nome do aluno ser "Marcos"
+### Procedimento
+* Um ambiente não é necessário nesse caso
+* Pegar informação de aluno
+* Insere informação
+* Selecionar opção "confirmar cadastro"
+### Valores
+<table>
+<tr>
+<th></th>
+<th>Nome</th>
+<th>CBJ</th>
+</tr>
+<tr>
+<td>TC01</td>
+<td>Victor</td>
+<td>112</td>
+</table>
+
+### Resultados
+<table>
+<tr>
+<th></th>
+<th>Ação do sistema</th>
+</tr>
+<tr>
+<td>TC01</td>
+<td>Sistema confirma filiação</td>
+</tr>
+</table>
+
+## TC02
+### Ambiente
+* Aluno já estar cadastrado
+* Nome do aluno ser "Marcos"
+### Procedimento
+* Preenche campo de busca
+### Valores
+<table>
+<tr>
+<th></th>
+<th>Nome</th>
+<th>CBJ</th>
+</tr>
+<tr>
+<td>TC01</td>
+<td>Marcos</td>
+<td>112</td>
+</table>
+
+### Resultados
+<table>
+<tr>
+<th></th>
+<th>Ação do sistema</th>
+</tr>
+<tr>
+<td>TC01</td>
+<td>Sistema confirma filiação</td>
+</tr>
+</table>
