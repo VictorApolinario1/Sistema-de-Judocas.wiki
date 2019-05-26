@@ -166,7 +166,7 @@ Fornece mais dados?</td>
 <td>Marcos</td>
 <td>123</td>
 <td></td>
-<td>Marcos</td></tr>
+
 <tr>
 
 </table>
@@ -187,7 +187,7 @@ Fornece mais dados?</td>
 </tr>
 <tr>
 <td>TC02</td>
-<td>Marcuide</td>
+<td>Marcos</td>
 <td>Informa que dados inválidos foram fornecidos</td>
 </tr>
 </table>
