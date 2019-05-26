@@ -1,12 +1,106 @@
-Caso de Uso | E8 - Buscar Entidade
---------- | ------
-Descrição   | Pesquisa por entidades cadastradas no sistema
-Ator(es)    | Primário: Secretário
-Prioridade    | Alta
-Risco  | Baixo
-Pre-condições / Suposições    |1.	Já existem entidades cadastradas no sistema;<br>2.	O secretário já sabe qual entidade vai buscar e algumas dados sobre ela;<br>3.	O secretário está com o sistema iniciado na tela principal.
-Trigger    | O Secretário necessecita dos dados de um entidade; Atualização de entidade;
-Fluxo de Eventos    | 1.	O Secretário seleciona a opção “Pesquisar Entidades” no sistema;<br>2.	O Sistema exibe a tela de busca de entidades;<br>3.	O Secretário fornece ao sistema os dados que ele já sabe sobre a entidade;<br>4.	O Secretário seleciona a opção “Buscar”;<br>5.	De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis entidadees que o Secretário estava procurando.
-Fluxo Alternativo  |4.a	O Sistema não encontrou nenhuma Entidade com os dados informados<br>4.a.1	O Sistema informa que nenhuma Entidade foi encontrada com os dados fornecidos;<br>4.a.2	Retorna para o passo 2.
-Pós-condições    | 
-Requisitos não- funcionais relacionados     | E1-1. Performance
+
+# Tabela de Cenários
+<table>
+<tr>
+<th>Número </th>
+<th>Cenário</th>
+</tr>
+<tr>
+<td>01</td>
+<td>FP</td>
+</tr>
+<tr>
+<td>02</td>
+<td>FP+FA01+FP</td>
+</tr>
+</table>
+
+## Tabela de decisão
+<table>
+<tr>
+<th></th>
+<th></th>
+<th>01</th>
+<th>02</th>
+</tr>
+<tr>
+<td>Decisão</td>
+<td>Fornecer dados ao sistema sobre o aluno?<br>
+Encontrar aluno?</td>
+<td> Sim <br> Sim</td>
+<td> Sim <br> Não</td>
+</tr>
+<tr>
+<td>Ação</td>
+<td>Sistema retorna lista de aluno?<br>
+Sistema informa que nenhum aluno foi encontrado?</td>
+<td> Sim <br> - </td>
+<td> Não <br> Sim </td>
+</tr><tr>
+</table>
+
+# Especificação
+## TC01
+### Ambiente
+* entidade já estar cadastrado
+* Nome da entidade ser "MMi"
+### Procedimento
+* Seleciona a opção "Pesquisar entidade"
+* Fornece dados do entidade
+* Insere informação
+* Seleciona a opção "Buscar"
+### Valores
+<table>
+<tr>
+<th></th>
+<th>Nome</th>
+<th>CBJ</th>
+</tr>
+<tr>
+<td>TC01</td>
+<td>Joao</td>
+<td>310</td>
+</table>
+
+### Resultados
+<table>
+<tr>
+<th></th>
+<th>Ação do sistema</th>
+</tr>
+<tr>
+<td>TC01</td>
+<td>Retorna entidadees</td>
+</tr>
+</table>
+
+## TC02
+### Ambiente
+* entidade já estar cadastrado
+* Nome do aluno ser "Hirota"
+### Procedimento
+* Preenche campo de busca
+### Valores
+<table>
+<tr>
+<th></th>
+<th>Nome</th>
+<th>CBJ</th>
+</tr>
+<tr>
+<td>TC01</td>
+<td>Hirota</td>
+<td>300</td>
+</table>
+
+### Resultados
+<table>
+<tr>
+<th></th>
+<th>Ação do sistema</th>
+</tr>
+<tr>
+<td>TC01</td>
+<td>Nenhum entidade encontrado de acordo com os dados</td>
+</tr>
+</table>
