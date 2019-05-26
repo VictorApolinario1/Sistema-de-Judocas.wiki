@@ -3,7 +3,7 @@
 # Tabela de Cenários
 <table>
 <tr>
-<th>Número</th>
+<th>Número </th>
 <th>Cenário</th>
 </tr>
 <tr>
