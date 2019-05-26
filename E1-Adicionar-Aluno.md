@@ -1,12 +1,70 @@
-Caso de Uso | E1 - Adicionar Aluno
---------- | ------
-Descrição   | Registra dados do aluno no sistema
-Ator(es)    | Primário: Secretário <br> Secundário:Aluno, Professor
-Prioridade    |  Alta
-Risco  | Baixo
-Pre-condições / Suposições    | 1.	O secretário está com o sistema iniciado na tela principal.<br>2.	A taxa de filiação já foi paga;
-Trigger    | O Aluno ou Professor solicita ao secretário filiação de Aluno na Federação;
-Fluxo de Eventos    | 1. O Aluno ou Professor solicita filiação de um aluno; <br> 2. O Secretário seleciona a opção “Cadastrar Aluno” do sistema;<br>3.	O Sistema exibe a tela de cadastro de alunos;<br>4.	O Aluno ou Professor fornece os dados do aluno a ser cadastrado;<br>5.	O Secretário insere os dados do Aluno no sistema;<br>6.	O Secretário seleciona a opção “Confirmar Cadastro”;<br>7.	O Sistema confirma a filiação do Aluno e fornece o número de filiado;
-Fluxo Alternativo  | 6.a	Dados inválidos foram fornecidos<br>6.a.1	O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrijidos;<br>6.a.2	Retorna para o passo 3.<br>6.b	Dados obrigatórios não foram fornecidos<br>6.b.1	O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos;<br>6.b.2	Retorna para o passo 3.
-Pós-condições    | 1. O Sistema emitir carteira de filiado
-Requisitos não- funcionais relacionados     | E1-1. Usabilidade<br> E1-2. Confiabilidade
+# Tabela de Cenários
+<table>
+<tr>
+<th>Número</th>
+<th>Cenário</th>
+</tr>
+<tr>
+<td>01</td>
+<td>FP</td>
+</tr>
+<tr>
+<td>02</td>
+<td>FP+FA01+FP</td>
+</tr><tr>
+<td>03</td>
+<td>FP+FA02+FP</td>
+</tr>
+</table>
+
+## Tabela de decisão
+<table>
+<tr>
+<th></th>
+<th></th>
+<th>01</th>
+<th>02</th>
+<th>03</th>
+</tr>
+<tr>
+<td>Decisão</td>
+<td>Preecheu todos os dados?<br>
+Preencheu com dados inválidos<br>
+Identificou campo obrigatório vazio?</td>
+<td> Sim <br> - <br> - </td>
+<td> Sim <br> Sim <br> - </td>
+<td> Não <br> Não <br> Sim </td>
+</tr>
+<tr>
+<td>Ação</td>
+<td>Confirmar cadastro?<br>
+Corrigir dados?<br>
+Preencher campos vazios?</td>
+<td> Sim <br> - <br> - </td>
+<td> Não <br> Sim <br> - </td>
+<td> Não <br> Sim <br> Sim </td>
+</tr><tr>
+</table>
+
+# Especificação
+## TC01
+### Ambiente
+* Um ambiente não é necessário nesse caso
+### Procedimento
+* Um ambiente não é necessário nesse caso
+* Pegar informação de aluno
+* Insere informação
+* Selecionar opção "confirmar cadastro"
+### Valores
+<table>
+<tr>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+</tr>
