@@ -59,12 +59,38 @@ Preencher campos vazios?</td>
 <table>
 <tr>
 <th></th>
-<th></th>
-<th></th>
-<th></th>
-<th></th>
-<th></th>
-<th></th>
-<th></th>
-<th></th>
+<th>Nome</th>
+<th>CBJ</th>
+<th>CPF</th>
+<th>E-mail</th>
+<th>Data-nascimento</th>
+<th>RG</th>
+<th>Orgão</th>
+<th>Fone 1</th>
+<th>Fone2</th>
 </tr>
+<tr>
+<td>TC01</td>
+<td>Victor</td>
+<td>112</td>
+<td></td>
+<td>juvenaspigas@gmail.com</td>
+<td>22/05/99</td>
+<td>53.270.971.8</td>
+<td>SSP</td>
+<td>(13)991252088</td>
+<td></td>
+</tr>
+</table>
+
+### Resultados
+<table>
+<tr>
+<th></th>
+<th>Mensagem do sistema</th>
+</tr>
+<tr>
+<td>TC01</td>
+<td>Sistema informa que dados obrigatórios não foram fornecidos</td>
+</tr>
+</table>
