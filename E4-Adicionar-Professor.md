@@ -100,7 +100,7 @@ Fornece mais dados?</td>
 <tr>
 <td>TC01</td>
 <td>Calebe</td>
-<td>Confirma atualização de dados</td>
+<td>Confirma inserção de dados</td>
 </tr>
 </table>
 
