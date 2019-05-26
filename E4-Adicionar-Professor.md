@@ -1,12 +1,258 @@
-Caso de Uso | E4 - Adicionar Professor 
---------- | ------
-Descrição   | Registra um professor no sistema
-Ator(es)    | Primário: Secretário<br> Secundário: Professor
-Prioridade    | Alta
-Risco  | Baixo
-Pre-condições / Suposições    | 1.	O secretário está com o sistema iniciado na tela principal.<br>2.	O Professor foi autorizado pela Federação para ministar aulas de judô;
-Trigger    |O Professor solicita ao secretário sua filiação;
-Fluxo de Eventos    | 1.	O Professor solicita seu cadastro;<br>2.	O Secretário seleciona a opção “Cadastrar Professor” no sistema;<br>3.	O Sistema exibe a tela de cadastro de professores;<br>4.	Se o Professor já tem registro no Sistema como Aluno<br>4.1	O Secretário seleciona a opção “Buscar Filiado”;<br>4.2	O Sistema mostra a tela de busca de filiados;<br>4.3	O Secretário informa os dados que sabe sobre o Professor;<br>4.4	O Secretário seleciona a opção “Buscar”<br>4.5	O Sistema mostra uma lista de possíveis Professores;<br>4.6	O Secretário seleciona o professor que está procurando;<br>5.	Senão<br>5.1	O Secretário insere os dados do Professor ao Sistema;<br>6.	O Secretário insere as Entidades em que o professor ministra aulas;<br>7.	O Secretário seleciona a opção “Confirmar Cadastro”;<br>8.	O Sistema confirma o cadastro do Professor e informa o número de filiado do mesmo;
-Fluxo Alternativo  | 4.4.a	O Sistema não encontra nenhum Professor<br>4.4.a.1	O Sistema informa que não encontrou nenhum resultado para aquela busca;<br>4.4.a.1 Retorna para o passo 4.2<br>7.a	Dados inválidos foram fornecidos<br>7.a.1	O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrijidos;<br>7.a.2	Retorna para o passo 3.<br>7.b	Dados obrigatórios não foram fornecidos<br>7.b.1	O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos;<br>7.b.2	Retorna para o passo 3.
-Pós-condições    | 
-Requisitos não- funcionais relacionados     | E1-1. Usabilidade<br> E1-2. Confiabilidade
+# Tabela de Cenários
+<table>
+<tr>
+<th>Número</th>
+<th>Cenário</th>
+</tr>
+<tr>
+<td>01</td>
+<td>FP</td>
+</tr>
+<tr>
+<td>02</td>
+<td>FP+FA01+FP</td>
+</tr><tr>
+<td>03</td>
+<td>FP+FA02+FP</td>
+</tr><tr>
+<td>04</td>
+<td>FP+FA03+FP</td>
+</tr>
+</table>
+
+## Tabela de decisão
+<table>
+<tr>
+<th></th>
+<th></th>
+<th>01</th>
+<th>02</th>
+<th>03</th>
+<th>04</th>
+</tr>
+<tr>
+<td>Decisão</td>
+<td>Secretário sabe o número de registro de aluno?<br>
+Dados inválidos foram fornecidos?<br>
+Dados obrigatórios foram todos fornecidos?</td>
+<td> Sim <br> - <br> - </td>
+<td> Não <br> - <br> - </td>
+<td> Sim <br> Sim <br> - </td>
+<td> Sim <br> Não <br> Sim </td>
+</tr>
+<tr>
+<td>Ação</td>
+<td>Seleciona opção buscar?<br>
+Corrige dados?<br>
+Fornece mais dados?</td>
+<td> Não <br> - <br> - </td>
+<td> Sim <br> - <br> - </td>
+<td> Não <br> Sim <br> - </td>
+<td> Não <br> Não <br> Sim </td>
+</tr><tr>
+</table>
+
+# Especificação
+## TC01
+### Ambiente
+* Aluno já estar cadastrado
+* Nome do aluno ser "Marcos" e o número de registro ser "123", CPF 532.876.567-86, email ser juvenaspigas@gmail.com, data-nascimento 08/05/99, RG 64.671.254-2, orgão SSP, telefone 1 ser 2342-5678
+### Procedimento
+* Selecionar opção "atualizar aluno"
+* Fornecer número CBJ do aluno
+* Fornecer novos dados
+* Selecionar a opção "atualizar dados"
+
+### Valores
+<table>
+<tr>
+<th></th>
+<th>Nome</th>
+<th>CBJ</th>
+<th>CPF</th>
+<th>E-mail</th>
+<th>Data-nascimento</th>
+<th>RG</th>
+<th>Orgão</th>
+<th>Fone 1</th>
+<th>Fone2</th>
+</tr>
+<tr>
+<td>TC01</td>
+<td>Marcos</td>
+<td>123</td>
+<td>532.876.567-86</td>
+<td>juvenaspigas@gmail.com</td>
+<td>08/05/99</td>
+<td>64.671.254-2</td>
+<td>SSP</td>
+<td>2342-5678</td>
+<td></td>
+</tr>
+</table>
+
+### Resultados
+<table>
+<tr>
+<th></th>
+<th>Nome do Aluno</th>
+<th>Mensagem do sistema</th>
+</tr>
+<tr>
+<td>TC01</td>
+<td>Marcola</td>
+<td>Confirma atualização de dados</td>
+</tr>
+</table>
+
+## TC02
+### Ambiente
+* Aluno já estar cadastrado
+* Nome do aluno ser "Marcos" e o número de registro ser "123"
+* O secretário não sabe o número de registro do aluno
+### Procedimento
+* Selecionar opção "procurar aluno"
+* Fornece dados
+* Seleciona "buscar"
+* Seleciona aluno buscado
+
+### Valores
+<table>
+<tr>
+<th></th>
+<th>Nome</th>
+<th>CBJ</th>
+</tr>
+<tr>
+<td>TC01</td>
+<td>Morcas</td>
+<td>123</td>
+</table>
+
+### Resultados
+<table>
+<tr>
+<th></th>
+<th>Ação do sistema</th>
+</tr>
+<tr>
+<td>TC01</td>
+<td>Retorna a lista de possíveis alunos</td>
+</tr>
+</table>
+
+## TC03
+### Ambiente
+* Aluno já estar cadastrado
+* Número de registro do aluno ser 1243
+### Procedimento
+* Selecionar opção "atualizar aluno"
+* Fornece número de registro de aluno
+* Fornece novos dados do aluno
+* Seleciona a opção "atualizar dados"
+* Fornece número de registro do aluno
+* Fornece novos dados corrigidos do aluno
+* Seleciona a opção "atualizar dados"
+
+### Valores
+<table>
+<tr>
+<th></th>
+<th>Nome</th>
+<th>CBJ</th>
+<th>CBJ digitado</th>
+<th>Nome novo</th>
+</tr>
+<tr>
+<td>TC01</td>
+<td>Morcas</td>
+<td>123</td>
+<td></td>
+<td>Marcuide</td></tr>
+<tr>
+<td>TC02</td>
+<td>Morcas</td>
+<td>123</td>
+<td></td>
+<td>Marcuide</td></tr>
+</tr>
+</table>
+
+### Resultados
+<table>
+<tr>
+<th></th>
+<th>Nome do aluno</th>
+<th>Mensagem do sistema</th>
+</tr>
+<tr>
+<td>TC01</td>
+<td>Marcuide</td>
+<td>Confirma atualização dos dados</td>
+</tr>
+<tr>
+</tr>
+<tr>
+<td>TC02</td>
+<td>Marcuide</td>
+<td>Informa que dados inválidos foram fornecidos</td>
+</tr>
+</table>
+
+## TC04
+### Ambiente
+* Aluno já estar cadastrado
+* Número de registro do aluno ser 1243
+### Procedimento
+* Selecionar opção "atualizar aluno"
+* Fornece número de registro de aluno
+* Fornece novos dados do aluno
+* Seleciona a opção "atualizar dados"
+* Fornece número de registro do aluno
+* Fornece novos dados que faltaram
+* Seleciona a opção "atualizar dados"
+
+### Valores
+<table>
+<tr>
+<th></th>
+<th>Nome</th>
+<th>CBJ</th>
+<th>CBJ digitado</th>
+<th>Nome novo</th>
+</tr>
+<tr>
+<td>TC01</td>
+<td>Morcas</td>
+<td>123</td>
+<td></td>
+<td>Marcuide</td></tr>
+<tr>
+<td>TC02</td>
+<td>Morcas</td>
+<td>123</td>
+<td></td>
+<td>Marcuide</td></tr>
+</tr>
+</table>
+
+### Resultados
+<table>
+<tr>
+<th></th>
+<th>Nome do aluno</th>
+<th>Mensagem do sistema</th>
+</tr>
+<tr>
+<td>TC01</td>
+<td>Morcas</td>
+<td>Confirma atualização dos dados</td>
+</tr>
+<tr>
+</tr>
+<tr>
+<td>TC02</td>
+<td>Marcuide</td>
+<td>Informa que dados inválidos foram fornecidos</td>
+</tr>
+</table>
