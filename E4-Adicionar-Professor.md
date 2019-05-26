@@ -32,7 +32,7 @@
 </tr>
 <tr>
 <td>Decisão</td>
-<td>Secretário sabe o número de registro de aluno?<br>
+<td>Secretário sabe o número de registro de professor?<br>
 Dados inválidos foram fornecidos?<br>
 Dados obrigatórios foram todos fornecidos?</td>
 <td> Sim <br> - <br> - </td>
