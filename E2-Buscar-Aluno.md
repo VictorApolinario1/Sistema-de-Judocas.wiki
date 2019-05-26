@@ -13,9 +13,6 @@
 <tr>
 <td>02</td>
 <td>FP+FA01+FP</td>
-</tr><tr>
-<td>03</td>
-<td>FP+FA02+FP</td>
 </tr>
 </table>
 
