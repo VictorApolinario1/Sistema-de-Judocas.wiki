@@ -48,20 +48,19 @@ Fornece mais dados?</td>
 <td> Não <br> - <br> - </td>
 <td> Sim <br> - <br> - </td>
 <td> Não <br> Sim <br> - </td>
-<td> Não <br> Não <br> Sim </td>
+<td> Sim <br> Sim <br> Sim </td>
 </tr><tr>
 </table>
 
 # Especificação
 ## TC01
 ### Ambiente
-* Aluno já estar cadastrado
-* Nome do aluno ser "Marcos" e o número de registro ser "123", CPF 532.876.567-86, email ser juvenaspigas@gmail.com, data-nascimento 08/05/99, RG 64.671.254-2, orgão SSP, telefone 1 ser 2342-5678
+* Cadastrar um professor novo no sistema
 ### Procedimento
-* Selecionar opção "atualizar aluno"
-* Fornecer número CBJ do aluno
-* Fornecer novos dados
-* Selecionar a opção "atualizar dados"
+* Selecionar opção "cadastrar professor"
+* Inserir dados professor
+* Selecione o botão confirmar.
+
 
 ### Valores
 <table>
@@ -79,14 +78,14 @@ Fornece mais dados?</td>
 </tr>
 <tr>
 <td>TC01</td>
-<td>Marcos</td>
+<td>Calebe</td>
 <td>123</td>
 <td>532.876.567-86</td>
-<td>juvenaspigas@gmail.com</td>
-<td>08/05/99</td>
-<td>64.671.254-2</td>
+<td>calebeteste@gmail.com</td>
+<td>08/05/90</td>
+<td>64.671.254-3</td>
 <td>SSP</td>
-<td>2342-5678</td>
+<td>2222-4444</td>
 <td></td>
 </tr>
 </table>
@@ -95,26 +94,26 @@ Fornece mais dados?</td>
 <table>
 <tr>
 <th></th>
-<th>Nome do Aluno</th>
+<th>Nome do professor</th>
 <th>Mensagem do sistema</th>
 </tr>
 <tr>
 <td>TC01</td>
-<td>Marcola</td>
+<td>Calebe</td>
 <td>Confirma atualização de dados</td>
 </tr>
 </table>
 
 ## TC02
 ### Ambiente
-* Aluno já estar cadastrado
-* Nome do aluno ser "Marcos" e o número de registro ser "123"
+* Professor possui cadastro como aluno
+* Nome do professor ser "Marcos" e o número de registro ser "123"
 * O secretário não sabe o número de registro do aluno
 ### Procedimento
-* Selecionar opção "procurar aluno"
-* Fornece dados
+* Selecionar opção "Cadastrar professor"
+* Ache a opção "Buscar filiado"
 * Seleciona "buscar"
-* Seleciona aluno buscado
+
 
 ### Valores
 <table>
@@ -125,7 +124,7 @@ Fornece mais dados?</td>
 </tr>
 <tr>
 <td>TC01</td>
-<td>Morcas</td>
+<td>Marcos</td>
 <td>123</td>
 </table>
 
@@ -137,22 +136,22 @@ Fornece mais dados?</td>
 </tr>
 <tr>
 <td>TC01</td>
-<td>Retorna a lista de possíveis alunos</td>
+<td>Retorna que não encontrou nenhum professor</td>
 </tr>
 </table>
 
 ## TC03
 ### Ambiente
-* Aluno já estar cadastrado
-* Número de registro do aluno ser 1243
+* Professor não ser cadastrado
+* Ter entidade já cadastrada
 ### Procedimento
-* Selecionar opção "atualizar aluno"
-* Fornece número de registro de aluno
-* Fornece novos dados do aluno
-* Seleciona a opção "atualizar dados"
-* Fornece número de registro do aluno
-* Fornece novos dados corrigidos do aluno
-* Seleciona a opção "atualizar dados"
+* Selecionar opção "cadastrar professor"
+* Insere dados do professor
+* Insere entidade
+* Confirmar cadastro
+* Insere correção dados professor
+* Insere entidade
+* Seleciona a opção "confirmar cadastro"
 
 ### Valores
 <table>
@@ -160,22 +159,16 @@ Fornece mais dados?</td>
 <th></th>
 <th>Nome</th>
 <th>CBJ</th>
-<th>CBJ digitado</th>
-<th>Nome novo</th>
+
 </tr>
 <tr>
 <td>TC01</td>
-<td>Morcas</td>
+<td>Marcos</td>
 <td>123</td>
 <td></td>
 <td>Marcuide</td></tr>
 <tr>
-<td>TC02</td>
-<td>Morcas</td>
-<td>123</td>
-<td></td>
-<td>Marcuide</td></tr>
-</tr>
+
 </table>
 
 ### Resultados
@@ -188,7 +181,7 @@ Fornece mais dados?</td>
 <tr>
 <td>TC01</td>
 <td>Marcuide</td>
-<td>Confirma atualização dos dados</td>
+<td>Dados invalidos fornecidos</td>
 </tr>
 <tr>
 </tr>
@@ -201,14 +194,14 @@ Fornece mais dados?</td>
 
 ## TC04
 ### Ambiente
-* Aluno já estar cadastrado
-* Número de registro do aluno ser 1243
+* Professor já estar cadastrado
+* Número de registro do professor ser 1243
 ### Procedimento
-* Selecionar opção "atualizar aluno"
-* Fornece número de registro de aluno
-* Fornece novos dados do aluno
+* Selecionar opção "adicionar professor"
+* Fornece número de registro de professor
+* Fornece novos dados do professor
 * Seleciona a opção "atualizar dados"
-* Fornece número de registro do aluno
+* Fornece número de registro do professor
 * Fornece novos dados que faltaram
 * Seleciona a opção "atualizar dados"
 
@@ -245,14 +238,10 @@ Fornece mais dados?</td>
 </tr>
 <tr>
 <td>TC01</td>
-<td>Morcas</td>
-<td>Confirma atualização dos dados</td>
+<td>Dados obrigatorios não fornecidos</td>
+<td></td>
 </tr>
 <tr>
 </tr>
-<tr>
-<td>TC02</td>
-<td>Marcuide</td>
-<td>Informa que dados inválidos foram fornecidos</td>
-</tr>
+
 </table>
