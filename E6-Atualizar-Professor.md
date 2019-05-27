@@ -225,13 +225,13 @@ Fornece mais dados?</td>
 <td>TC01</td>
 <td>Fabio</td>
 <td>123</td>
-<td></td>
+<td>123</td>
 <td>Andre</td></tr>
 <tr>
 <td>TC02</td>
 <td>Fabio</td>
 <td>123</td>
-<td></td>
+<td>1243</td>
 <td>Andre</td></tr>
 </tr>
 </table>
@@ -245,14 +245,14 @@ Fornece mais dados?</td>
 </tr>
 <tr>
 <td>TC01</td>
-<td>Fabio</td>
+<td>Andre</td>
 <td>Confirma atualização dos dados</td>
 </tr>
 <tr>
 </tr>
 <tr>
 <td>TC02</td>
-<td>Andre</td>
+<td>Fabio</td>
 <td>Informa que dados inválidos foram fornecidos</td>
 </tr>
 </table>
