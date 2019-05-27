@@ -25,15 +25,15 @@
 </tr>
 <tr>
 <td>Decisão</td>
-<td>Fornecer dados ao sistema sobre o aluno?<br>
-Encontrar aluno?</td>
+<td>Fornecer dados ao sistema sobre a entidade?<br>
+Encontrar entidade?</td>
 <td> Sim <br> Sim</td>
 <td> Sim <br> Não</td>
 </tr>
 <tr>
 <td>Ação</td>
 <td>Sistema retorna lista de aluno?<br>
-Sistema informa que nenhum aluno foi encontrado?</td>
+Sistema informa que nenhum entidade foi encontrado?</td>
 <td> Sim <br> - </td>
 <td> Não <br> Sim </td>
 </tr><tr>
