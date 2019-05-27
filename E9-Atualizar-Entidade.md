@@ -56,7 +56,7 @@ Fornece mais dados?</td>
 ## TC01
 ### Ambiente
 * Entidade já estar cadastrado
-* Nome do Entidade ser "Fatec" e o número de registro ser "123", CPF 532.876.567-86, email ser juvenaspigas@gmail.com, data-nascimento 08/05/99, RG 64.671.254-2, orgão SSP, telefone 1 ser 2342-5678
+* Nome do Entidade ser "Fatec" ,ser do bairro Ipiranga número 139 e tel: 44477383
 ### Procedimento
 * Selecionar opção "atualizar Entidade"
 * Fornecer número CBJ do Entidade
