@@ -56,7 +56,7 @@ Fornece mais dados?</td>
 ## TC01
 ### Ambiente
 * Entidade já estar cadastrado
-* Nome do Entidade ser "Fatec" ,ser do bairro Ipiranga número 139 e tel: 44477383
+* Nome do Entidade ser "SpJudo" ,ser do bairro Ipiranga número 139 e tel: 44477383
 ### Procedimento
 * Selecionar opção "atualizar Entidade"
 * Fornecer número CBJ do Entidade
@@ -75,7 +75,7 @@ Fornece mais dados?</td>
 </tr>
 <tr>
 <td>TC01</td>
-<td>Fatec</td>
+<td>SpJudo</td>
 <td>rua ipiranga</td>
 <td>44477383</td>
 <td>Ipiranga</td>
@@ -92,7 +92,7 @@ Fornece mais dados?</td>
 </tr>
 <tr>
 <td>TC01</td>
-<td>Fatec</td>
+<td>SpJudo</td>
 <td>Confirma atualização de dados</td>
 </tr>
 </table>
@@ -100,7 +100,7 @@ Fornece mais dados?</td>
 ## TC02
 ### Ambiente
 * Entidade já estar cadastrado
-* Nome do Entidade ser "Mackenzie" e o número de registro ser "123",localizado na Maria Antonia
+* Nome do Entidade ser "FFPJ" e o número de registro ser "123",localizado na Maria Antonia
 * O secretário não sabe o número de registro do Entidade
 ### Procedimento
 * Selecionar opção "atualizar entidade"
@@ -120,7 +120,7 @@ Fornece mais dados?</td>
 </tr>
 <tr>
 <td>TC01</td>
-<td>Mackenzie</td>
+<td>FFPJ</td>
 <td>rua Maria Antonia</td>
 <td>44477383</td>
 <td>Higienopolis</td>
@@ -164,16 +164,16 @@ Fornece mais dados?</td>
 </tr>
 <tr>
 <td>TC01</td>
-<td>Mackenzie</td>
+<td>FFPJ</td>
 <td>123</td>
 <td>123</td>
-<td>Harward</td></tr>
+<td>JudoClub</td></tr>
 <tr>
 <td>TC01</td>
-<td>Mackenzie</td>
+<td>FFPJ</td>
 <td>123</td>
 <td>1234</td>
-<td>Harward</td></tr>
+<td>JudoClub</td></tr>
 
 </table>
 
@@ -186,14 +186,15 @@ Fornece mais dados?</td>
 </tr>
 <tr>
 <td>TC01</td>
-<td>Harward</td>
+<td>JudoClub</td>
 <td>Confirma atualização dos dados</td>
 </tr>
 <tr>
 </tr>
 <tr>
 <td>TC02</td>
-<td>Mackenzie</td>
+<td>FFPJ</td>
 <td>Informa que dados inválidos foram fornecidos</td>
 </tr>
 </table>
+
