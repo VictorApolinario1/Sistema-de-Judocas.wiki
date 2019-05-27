@@ -143,7 +143,7 @@ Fornece mais dados?</td>
 ## TC03
 ### Ambiente
 * Entidade já estar cadastrado
-* Número de registro do Entidade ser 1243
+* Número de registro do Entidade ser 123 porém digitou 1234
 ### Procedimento
 * Selecionar opção "atualizar Entidade"
 * Fornece número de registro de Entidade
@@ -166,15 +166,9 @@ Fornece mais dados?</td>
 <td>TC01</td>
 <td>Mackenzie</td>
 <td>123</td>
-<td></td>
+<td>1234</td>
 <td>Harward</td></tr>
-<tr>
-<td>TC02</td>
-<td>Mackenzie</td>
-<td>123</td>
-<td></td>
-<td>Harward</td></tr>
-</tr>
+
 </table>
 
 ### Resultados
