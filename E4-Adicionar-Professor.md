@@ -178,13 +178,7 @@ Fornece mais dados?</td>
 <th>Nome do aluno</th>
 <th>Mensagem do sistema</th>
 </tr>
-<tr>
-<td>TC01</td>
-<td>Marcos</td>
-<td>Dados invalidos fornecidos</td>
-</tr>
-<tr>
-</tr>
+
 <tr>
 <td>TC02</td>
 <td>Marcos</td>
