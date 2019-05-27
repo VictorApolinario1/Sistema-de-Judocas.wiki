@@ -144,7 +144,7 @@ Fornece mais dados?</td>
 ## TC03
 ### Ambiente
 * Professor já estar cadastrado
-* Número de registro do Professor ser 1243
+* Ausência de dados no número de registro
 ### Procedimento
 * Selecionar opção "atualizar Professor"
 * Fornece número de registro de Professor
@@ -188,15 +188,9 @@ Fornece mais dados?</td>
 <tr>
 <td>TC01</td>
 <td>Andre</td>
-<td>Confirma atualização dos dados</td>
+<td>Ausência de dados necessários</td>
 </tr>
-<tr>
-</tr>
-<tr>
-<td>TC02</td>
-<td>Andre</td>
-<td>Informa que dados inválidos foram fornecidos</td>
-</tr>
+
 </table>
 
 ## TC04
