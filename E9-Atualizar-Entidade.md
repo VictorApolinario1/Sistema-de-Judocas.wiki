@@ -143,7 +143,7 @@ Fornece mais dados?</td>
 ## TC03
 ### Ambiente
 * Entidade já estar cadastrado
-* Número de registro do Entidade ser 123 porém digitou 1234
+* Número de registro do Entidade ser 123 porém digitou 1234 e outro digitou 123
 ### Procedimento
 * Selecionar opção "atualizar Entidade"
 * Fornece número de registro de Entidade
@@ -162,6 +162,12 @@ Fornece mais dados?</td>
 <th>CBJ digitado</th>
 <th>Nome novo</th>
 </tr>
+<tr>
+<td>TC01</td>
+<td>Mackenzie</td>
+<td>123</td>
+<td>123</td>
+<td>Harward</td></tr>
 <tr>
 <td>TC01</td>
 <td>Mackenzie</td>
