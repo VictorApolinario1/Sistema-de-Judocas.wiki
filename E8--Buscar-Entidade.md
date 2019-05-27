@@ -54,12 +54,10 @@ Sistema informa que nenhum entidade foi encontrado?</td>
 <tr>
 <th></th>
 <th>Nome</th>
-<th>CBJ</th>
 </tr>
 <tr>
 <td>TC01</td>
 <td>MMi</td>
-<td>310</td>
 </table>
 
 ### Resultados
@@ -77,20 +75,18 @@ Sistema informa que nenhum entidade foi encontrado?</td>
 ## TC02
 ### Ambiente
 * entidade já estar cadastrado
-* Nome do aluno ser "Hirota"
-### Procedimento
+* Nome da entidade ser "FP"
+## Procedimento
 * Preenche campo de busca
 ### Valores
 <table>
 <tr>
 <th></th>
 <th>Nome</th>
-<th>CBJ</th>
 </tr>
 <tr>
 <td>TC01</td>
-<td>Hirota</td>
-<td>300</td>
+<td>FP</td>
 </table>
 
 ### Resultados
