@@ -77,7 +77,7 @@ Fornece mais dados?</td>
 </tr>
 <tr>
 <td>TC01</td>
-<td>Mack</td>
+<td>RioJudo</td>
 <td>123</td>
 <td>532.876.567-86</td>
 <td>4444-8888</td>
@@ -99,7 +99,7 @@ Fornece mais dados?</td>
 </tr>
 <tr>
 <td>TC01</td>
-<td>Calebe</td>
+<td>RioJudo</td>
 <td>Confirma inserção de dados</td>
 </tr>
 </table>
@@ -184,7 +184,7 @@ Fornece mais dados?</td>
 </tr>
 <tr>
 <td>TC01</td>
-<td>Hirota</td>
+<td>Fighters</td>
 <td>123</td>
 <td>ooo6.567-86</td>
 <td>4444-8888</td>
@@ -207,7 +207,7 @@ Fornece mais dados?</td>
 </tr>
 <tr>
 <td>TC01</td>
-<td>Hirota</td>
+<td>Fighter</td>
 <td>Dados não fornecidos</td>
 </tr>
 <tr>
