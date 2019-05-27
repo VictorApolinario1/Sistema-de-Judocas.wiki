@@ -100,9 +100,11 @@ Fornece mais dados?</td>
 ## TC02
 ### Ambiente
 * Entidade já estar cadastrado
-* Nome do Entidade ser "Mackenzie" e o número de registro ser "123"
+* Nome do Entidade ser "Mackenzie" e o número de registro ser "123",localizado na Maria Antonia
 * O secretário não sabe o número de registro do Entidade
 ### Procedimento
+* Selecionar opção "atualizar entidade"
+* Fornece número de registro 
 * Selecionar opção "procurar Entidade"
 * Fornece dados
 * Seleciona "buscar"
