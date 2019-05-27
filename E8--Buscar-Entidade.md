@@ -32,7 +32,7 @@ Encontrar entidade?</td>
 </tr>
 <tr>
 <td>Ação</td>
-<td>Sistema retorna lista de aluno?<br>
+<td>Sistema retorna lista de entidade?<br>
 Sistema informa que nenhum entidade foi encontrado?</td>
 <td> Sim <br> - </td>
 <td> Não <br> Sim </td>
